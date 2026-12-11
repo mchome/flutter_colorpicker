@@ -9,6 +9,8 @@ dependencies:
     sdk: flutter
   flutter_colorpicker:
     path: ../
+  material_ui: ^1.0.0
+  cupertino_ui: ^1.0.0
 
 dev_dependencies:
   flutter_lints: ^1.0.0
@@ -17,4 +19,5 @@ flutter:
   uses-material-design: true
 
 environment:                                                            
-  sdk: ">=2.12.0 <3.0.0"
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.44.0"
