@@ -8,6 +8,10 @@ Adorable color pickers out of the box with highly customized widgets to all deve
 
 [Web Example](https://mchome.github.io/flutter_colorpicker)
 
+## Requirements
+
+The pickers are built with [`material_ui`](https://pub.dev/packages/material_ui), the standalone Material library that replaces `package:flutter/material.dart`. Use them in an app that imports `package:material_ui/material_ui.dart` (Flutter 3.44 or newer). Apps still on `package:flutter/material.dart` should stay on version 1.1.0.
+
 ## Getting Started
 
 Use it in [showDialog] widget:
