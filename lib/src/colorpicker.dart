@@ -4,7 +4,7 @@
 
 library hsv_picker;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'palette.dart';
 import 'utils.dart';
 
@@ -269,8 +269,6 @@ class _ColorPickerState extends State<ColorPicker> {
         return colorPickerSlider(TrackType.green);
       case PaletteType.rgbWithRed:
         return colorPickerSlider(TrackType.red);
-      default:
-        return const SizedBox();
     }
   }
 

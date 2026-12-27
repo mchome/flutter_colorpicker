@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [Unreleased]
+
+- [#137](https://github.com/mchome/flutter_colorpicker/issues/137) Migrate from `package:flutter/material.dart` to `package:material_ui/material_ui.dart`. Fixes "No Material widget found" for the hex input and the color label dropdown in apps that use `material_ui`.
+- **Breaking:** requires Flutter `>=3.44.0` and Dart `>=3.12.0`, and adds a dependency on `material_ui`. Apps still on `package:flutter/material.dart` should stay on 1.1.0 until they migrate.
+
 ## [1.1.0]
 
 - [#75](https://github.com/mchome/flutter_colorpicker/pull/75) Enable ColorPickerInput in landscape mode.
